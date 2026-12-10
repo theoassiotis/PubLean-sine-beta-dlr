@@ -1,0 +1,10 @@
+Direct host bwrap preflight: exit 1
+bwrap: setting up uid map: Read-only file system
+Docker attempt before creating /run/user: comparator exit 1
+bwrap: Can't mkdir /run/user: Read-only file system
+error: Child exited with 1
+Docker attempt before enabling nested proc mounts: comparator exit 1
+bwrap: Can't mount proc on /newroot/proc: Operation not permitted
+error: Child exited with 1
+First fully sandboxed comparison during drafting: comparator exit 1
+error: Const does not match between challenge and target 'SineBetaComparator.proposition93Compression._proof_2'

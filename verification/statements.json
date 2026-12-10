@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "declaration": "SineBetaComparator.theorem11",
+      "signature": "theorem theorem11 :\n    \u2200 (q \u03b2 : \u211d), 1 < q \u2192 q < 2 \u2192 0 < \u03b2 \u2192\n      \u2203 S : PointProcess, IsSineBeta \u03b2 S \u2227\n        \u2200 P : PointProcess, (IsStationary P \u2227 processEnergy q P < \u22a4 \u2227 CanonicalDLR \u03b2 P) \u2194 P = S",
+      "signature_token_sha256": "f9e42259a11de97991e5d807f4479c89d0573ce9f30880cba3c6ebda039b9774",
+      "proof_status": "proved in the historical source",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "SineBetaComparator.theorem11Existence",
+      "signature": "theorem theorem11Existence :\n    \u2200 (q \u03b2 : \u211d), 1 < q \u2192 q < 2 \u2192 0 < \u03b2 \u2192\n      \u2203 S : PointProcess, IsSineBeta \u03b2 S \u2227 IsStationary S \u2227\n        processEnergy q S < \u22a4 \u2227 CanonicalDLR \u03b2 S",
+      "signature_token_sha256": "42112ff126211638c37d33cbfbaac00ac53614fa1b879a96bdacd81666e7b828",
+      "proof_status": "proved in the historical source",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "SineBetaComparator.theorem11Identification",
+      "signature": "theorem theorem11Identification :\n    \u2200 (q \u03b2 : \u211d), 1 < q \u2192 q < 2 \u2192 0 < \u03b2 \u2192\n      \u2200 S P : PointProcess, IsSineBeta \u03b2 S \u2192 IsStationary P \u2192\n        processEnergy q P < \u22a4 \u2192 CanonicalDLR \u03b2 P \u2192 P = S",
+      "signature_token_sha256": "70b9dddfc8784a12feb2a8ec8b32b32df9dec6167ca51fe872c3416eee75a100",
+      "proof_status": "proved in the historical source",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "SineBetaComparator.proposition27Rigidity",
+      "signature": "theorem proposition27Rigidity :\n    \u2200 (q \u03b2 : \u211d), 1 < q \u2192 q < 2 \u2192 0 < \u03b2 \u2192\n      \u2200 P : PointProcess, IsStationary P \u2192 processEnergy q P < \u22a4 \u2192 CanonicalDLR \u03b2 P \u2192\n        \u2200 \u039b : Set \u211d, MeasurableSet \u039b \u2192 Bornology.IsBounded \u039b \u2192\n          @Measurable Configuration \u2115 (completedSigma P (exteriorSigma \u039b) (exteriorSigma_le \u039b))\n            inferInstance (fun \u03b3 => \u03b3.count \u039b)",
+      "signature_token_sha256": "4b305492210444b039aebf042e5622687dd12c424a2b9afb74629cd3556bdf33",
+      "proof_status": "proved in the historical source",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "SineBetaComparator.proposition27IntensityAndVariance",
+      "signature": "theorem proposition27IntensityAndVariance :\n    \u2200 (q \u03b2 : \u211d), 1 < q \u2192 q < 2 \u2192 0 < \u03b2 \u2192\n      \u2200 P : PointProcess, IsStationary P \u2192 processEnergy q P < \u22a4 \u2192 CanonicalDLR \u03b2 P \u2192\n        UnitIntensity P \u2227 LinearCountDiscrepancy P \u2227 SublinearCountDiscrepancy P",
+      "signature_token_sha256": "8ceb40c2e1fad5876e22532f37b1c33a4fd4c890b4ae1d27baeb22c72845cc87",
+      "proof_status": "proved in the historical source",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "SineBetaComparator.proposition27UniformMove",
+      "signature": "theorem proposition27UniformMove :\n    \u2200 (\u03b2 : \u211d) (P : PointProcess), CanonicalDLR \u03b2 P \u2192 \u2200 \u039b : Window,\n      \u2200\u1d50 \u03b3 \u2202P.toMeasure, \u2203 M : Configuration \u2192 \u211d,\n        (\u2200 \u03b5 : \u211d, 0 < \u03b5 \u2192 \u2200\u1da0 p : \u2115 in atTop,\n          1 \u2264 p \u2227 \u039b.carrier \u2286 cutoff p \u2227\n            \u2200 \u03b7 \u2208 Configuration.fibre \u039b.carrier (\u03b3.count \u039b.carrier),\n              |truncatedMove \u039b p \u03b7 \u03b3 - M \u03b7| < \u03b5) \u2227\n        0 < partition \u03b2 \u039b \u03b3 M \u2227 partition \u03b2 \u039b \u03b3 M < \u22a4",
+      "signature_token_sha256": "5ebe63b9df9a2b1d3cf57045cd9131c1158f967903634a78f34829b9c0161787",
+      "proof_status": "proved in the historical source",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "SineBetaComparator.lemma28Simplicity",
+      "signature": "theorem lemma28Simplicity :\n    \u2200 (\u03b2 : \u211d) (P : PointProcess), CanonicalDLR \u03b2 P \u2192\n      \u2200\u1d50 \u03b3 \u2202P.toMeasure, \u03b3.Simple",
+      "signature_token_sha256": "c54768e32b848735a15d1bd0d4eb2f4a7c620bc6ab7bc13c0041c4d61816bbd5",
+      "proof_status": "proved in the historical source",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "SineBetaComparator.lemma29CircularDLR",
+      "signature": "theorem lemma29CircularDLR :\n    \u2200 (\u03b2 : \u211d), 0 < \u03b2 \u2192 \u2200 P : PointProcess, IsSineBeta \u03b2 P \u2192 CanonicalDLR \u03b2 P",
+      "signature_token_sha256": "21364c63d54ace6cc8bf30bc0fd928633e5fcce4e81e52aa66187e4c65ede395",
+      "proof_status": "proved in the historical source",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "SineBetaComparator.lemma31Positive",
+      "signature": "theorem lemma31Positive :\n    \u2200 (L : \u211d) (hL : 0 < L) (n : \u2115) (hn : 0 < n) (\u03b6 : Configuration),\n      \u03b6 \u2208 Configuration.fibre (box n) n \u2192 \u03b6.Simple \u2192\n      let D := (n : \u211d) - L\n      let a := L / (n : \u211d)\n      let \u03b7 := \u03b6.dilate a (div_pos hL (Nat.cast_pos.mpr hn))\n      intrinsicEnergy L \u03b7 + ((D ^ 2 * Real.log L : \u211d) : EReal) =\n        intrinsicEnergy n \u03b6 +\n          ((2 * D / (n : \u211d) * dilationStatistic n \u03b6 +\n            (3 / 2 : \u211d) * D ^ 2 + (n : \u211d) * Real.log a : \u211d) : EReal)",
+      "signature_token_sha256": "3d7bf1100faaeca58d13ec9bd76ab435372421560c87db040212e7cca773773a",
+      "proof_status": "proved in the historical source",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "SineBetaComparator.lemma31Empty",
+      "signature": "theorem lemma31Empty :\n    intrinsicEnergy 0 Configuration.empty = 0 \u2227\n      dilationStatistic 0 Configuration.empty = 0 \u2227\n      \u2200 L : \u211d, 0 < L \u2192\n        intrinsicEnergy L Configuration.empty + ((L ^ 2 * Real.log L : \u211d) : EReal) =\n          (((3 / 2 : \u211d) * L ^ 2 : \u211d) : EReal)",
+      "signature_token_sha256": "66a08068a3cacee81c1cb415b27f47740dab96a1586455d284485bb263c0c1cf",
+      "proof_status": "proved in the historical source",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "SineBetaComparator.lemma91Density",
+      "signature": "theorem lemma91Density :\n    \u2200 (q : \u211d), 1 < q \u2192 q < 2 \u2192 \u2200 \u03b3 : Configuration, pointEnergy q \u03b3 < \u22a4 \u2192\n      Tendsto (fun R : \u211d => (\u03b3.measure (Icc (-R) R)).toReal / (2 * R)) atTop (\ud835\udcdd 1)",
+      "signature_token_sha256": "33cea6251522db1a6575bafb549bfe6b9be698f8dc1aabeb4715fc5fdb285b8b",
+      "proof_status": "proved in the historical source",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "SineBetaComparator.lemma92Compression",
+      "signature": "theorem lemma92Compression :\n    \u2200 (\u03b2 : \u211d) (P : PointProcess), CanonicalDLR \u03b2 P \u2192\n      \u2200 (m : \u2115) (hm : 0 < m), \u2203 C : PointProcess,\n        C.toMeasure = P.toMeasure.map (fun \u03b3 => \u03b3.dilate ((m : \u211d)\u207b\u00b9)\n          (inv_pos.mpr (Nat.cast_pos.mpr hm))) \u2227\n        CanonicalDLR \u03b2 C \u2227 (IsStationary P \u2192 IsStationary C) \u2227\n        (\u2200 intensity : \u211d\u22650\u221e, P.toMeasure.bind Configuration.measure = intensity \u2022 (volume : Measure \u211d) \u2192\n          C.toMeasure.bind Configuration.measure = ((m : \u211d\u22650\u221e) * intensity) \u2022 (volume : Measure \u211d))",
+      "signature_token_sha256": "077e4a36e9a99e7ae170ddbac41e24e04414e865af5a1b5495af0097a1173a0b",
+      "proof_status": "proved in the historical source",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "SineBetaComparator.proposition93Compression",
+      "signature": "theorem proposition93Compression :\n    \u2200 (q \u03b2 : \u211d), 1 < q \u2192 q < 2 \u2192 0 < \u03b2 \u2192\n      \u2200 S : PointProcess, IsSineBeta \u03b2 S \u2192 \u2200 (m : \u2115) (hm : 2 \u2264 m),\n        \u2203 C : PointProcess,\n          C.toMeasure = S.toMeasure.map (fun \u03b3 => \u03b3.dilate ((m : \u211d)\u207b\u00b9)\n            (inv_pos.mpr (Nat.cast_pos.mpr (lt_of_lt_of_le (Nat.zero_lt_succ 1) hm)))) \u2227\n          IsStationary C \u2227 CanonicalDLR \u03b2 C \u2227 (\u2200\u1d50 \u03b3 \u2202C.toMeasure, \u03b3.Simple) \u2227\n          (\u2200 B : Set \u211d, MeasurableSet B \u2192 Bornology.IsBounded B \u2192\n            (\u222b\u207b \u03b3, \u03b3.measure B \u2202C.toMeasure) = (m : \u211d\u22650\u221e) * volume B) \u2227\n          C \u2260 S \u2227 processEnergy q C = \u22a4",
+      "signature_token_sha256": "d75b1a050d08123e09643070b6acda72ab84ad070aeed0eb532af1d18f707d31",
+      "proof_status": "proved in the historical source",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "SineBetaComparator.vacuumExample",
+      "signature": "theorem vacuumExample :\n    \u2200 (q \u03b2 : \u211d), 0 < \u03b2 \u2192 \u2203 V : PointProcess,\n      V.toMeasure = Measure.dirac Configuration.empty \u2227\n      IsStationary V \u2227 CanonicalDLR \u03b2 V \u2227 \u00ac UnitIntensity V \u2227 processEnergy q V = \u22a4",
+      "signature_token_sha256": "253d9dcad6f1b320e65daa4c0a07e942ffd5b30fb2d0d07649f25d0e2a030bd3",
+      "proof_status": "proved in the historical source",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "SineBetaComparator.proposition94Mixture",
+      "signature": "theorem proposition94Mixture :\n    \u2200 (q \u03b2 : \u211d), 1 < q \u2192 q < 2 \u2192 0 < \u03b2 \u2192\n      \u2200 S : PointProcess, IsSineBeta \u03b2 S \u2192 \u2203 M : PointProcess,\n        M.toMeasure = (2 : \u211d\u22650\u221e)\u207b\u00b9 \u2022 Measure.dirac Configuration.empty +\n          (2 : \u211d\u22650\u221e)\u207b\u00b9 \u2022 S.toMeasure.map\n            (fun \u03b3 => \u03b3.dilate (2 : \u211d)\u207b\u00b9 (inv_pos.mpr zero_lt_two)) \u2227\n        IsStationary M \u2227 UnitIntensity M \u2227 (\u2200\u1d50 \u03b3 \u2202M.toMeasure, \u03b3.Simple) \u2227\n        CanonicalDLR \u03b2 M \u2227 processEnergy q M = \u22a4 \u2227 M.toMeasure \u27c2\u2098 S.toMeasure",
+      "signature_token_sha256": "6c620362c0d025cb8aa99786726a6ec877778e2fd8e341e9b5862d02b6c7a133",
+      "proof_status": "proved in the historical source",
+      "external_mathematical_hypotheses": []
+    }
+  ],
+  "production_exports": [
+    "SineBetaDLR.theorem_1_1_proof",
+    "SineBetaDLR.theorem_1_1_existence_proof",
+    "SineBetaDLR.theorem_1_1_identification"
+  ],
+  "defining_sources": [
+    "SineBetaDLR/Configuration.lean",
+    "SineBetaDLR/CanonicalDLR.lean",
+    "SineBetaDLR/ElectricEnergy.lean",
+    "SineBetaDLR/MainStatement.lean",
+    "SineBetaDLR/StructuralStatements.lean",
+    "SineBetaDLR/DilationStatement.lean"
+  ]
+}

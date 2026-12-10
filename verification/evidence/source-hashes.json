@@ -1,0 +1,20 @@
+[
+  {
+    "artifact": "sandboxed-run.log",
+    "original_sha256": "7f1dd282d4668e6e2ffe902f10c64231abff94b61d50f421ae33942ae0ccce65",
+    "excerpt_sha256": "56760fce55b37b8318bf65557387799768965f53feed5ba634bb04beae84cf4f",
+    "selection": "Selected original lines. Paths, source commit identifiers, dependency metadata and build detail omitted."
+  },
+  {
+    "artifact": "axioms.log",
+    "original_sha256": "6b4951863546fd883c78118ebd6769a1065b6f4f248c34500e7d8e58bad2d291",
+    "excerpt_sha256": "473d5ff4112d11345d398edd09c27a1ae58a4c1944381d56b731834087912e3d",
+    "selection": "Selected original lines. Paths, source commit identifiers, dependency metadata and build detail omitted."
+  },
+  {
+    "artifact": "initial-diagnostics.log",
+    "original_sha256": "67fba346f51eaf10cf8f560ca7d1b0d81297849c9bffaf162766ea85fdbfe844",
+    "excerpt_sha256": "94488b3aa5354bfc989507dc064b7cc94e4b6410431b70041a15aea53614e915",
+    "selection": "Selected original lines. Paths, source commit identifiers, dependency metadata and build detail omitted."
+  }
+]

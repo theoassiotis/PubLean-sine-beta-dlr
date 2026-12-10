@@ -1,0 +1,32 @@
+{
+  "challenge_module": "ComparatorChecks.Challenge",
+  "solution_module": "ComparatorChecks.Solution",
+  "theorem_names": [
+    "SineBetaComparator.theorem11",
+    "SineBetaComparator.theorem11Existence",
+    "SineBetaComparator.theorem11Identification",
+    "SineBetaComparator.proposition27Rigidity",
+    "SineBetaComparator.proposition27IntensityAndVariance",
+    "SineBetaComparator.proposition27UniformMove",
+    "SineBetaComparator.lemma28Simplicity",
+    "SineBetaComparator.lemma29CircularDLR",
+    "SineBetaComparator.lemma31Positive",
+    "SineBetaComparator.lemma31Empty",
+    "SineBetaComparator.lemma91Density",
+    "SineBetaComparator.lemma92Compression",
+    "SineBetaComparator.proposition93Compression",
+    "SineBetaComparator.vacuumExample",
+    "SineBetaComparator.proposition94Mixture"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "lean4lean": [
+      "lean4lean",
+      "--import"
+    ]
+  }
+}

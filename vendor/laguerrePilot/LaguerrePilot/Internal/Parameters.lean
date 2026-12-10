@@ -1,0 +1,15 @@
+/- Documentation-only changes: nonmathematical comments removed. -/
+module
+
+public import LaguerrePilot.Imports
+import Mathlib.Tactic.Linarith
+
+public section
+
+namespace LaguerrePilot.Internal
+
+/-- Positivity follows from the beta parameter range. -/
+lemma theta_pos (β θ : ℝ) (hβ : 1 ≤ β) (hθ : θ = β / 2) : 0 < θ := by
+  linarith only [hβ, hθ]
+
+end LaguerrePilot.Internal
