@@ -1,0 +1,62 @@
+{
+  "source_commit": "4760514daf5c951271f53af81341351fe94c27dc",
+  "date": "2026-12-10",
+  "platform": "Linux 6.18.64 x86_64",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "lean_commit": "c9afcddf514a6772bd4d649f7cfc04eff0b9f15e",
+  "lake": "5.0.0-src+c9afcdd",
+  "cpu_limit": 4,
+  "fresh_checkout": true,
+  "preexisting_owned_or_companion_build_outputs": false,
+  "restored_public_dependency_caches": 9,
+  "resolved_companion_inputs": "Bundled vendor source in this source commit",
+  "commands": [
+    {
+      "command": "python3 -B verification/check.py",
+      "exit_status": 0
+    },
+    {
+      "command": "lake env true",
+      "exit_status": 0
+    },
+    {
+      "command": "lake build",
+      "captured_exit_status": 0,
+      "jobs": 9525,
+      "reported_outer_execution_status": 1
+    },
+    {
+      "command": "bash scripts/verify.sh",
+      "exit_status": 0,
+      "includes": "ordinary build, solution build, Check.lean elaboration, source and axiom policy checks"
+    }
+  ],
+  "freshly_built_modules_by_namespace": {
+    "SineBetaDLR": 294,
+    "OrbitalBeta": 86,
+    "LaguerrePilot": 1,
+    "LaguerreGeneral": 29,
+    "OV": 90,
+    "OrbitalBetaRandomEntire": 7,
+    "CBetaE": 197
+  },
+  "axiom_reports": 18,
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "new_comparator_or_external_kernel_runs": false,
+  "historical_evidence_preserved": true,
+  "evidence_sha256": {
+    "cloud-build-2026-12-10.log": "0afc5f52914e2263d62244f5d6cd40a2960140c6f5c24a76eae9e4c4af78998c",
+    "cloud-compilation-checks-2026-12-10.log": "18556cee299f89b56a8c3c721ce64723ff1a535ffd307d76e1c9cb0f1974eb1c",
+    "cloud-axioms-2026-12-10.log": "05cab5fbc8e1fe81504eb683237b9b1fc6ee20ada501f438353dbc18633f2473"
+  },
+  "limitations": [
+    "The first outer command launcher reported status 1 despite a captured Lake build status 0 and successful build log.",
+    "The complete documented verification script subsequently exited 0.",
+    "The normal build target covers the root library and required companion import closure; additional unused companion modules are not all compiled by that target.",
+    "Statement agreement and independent kernel acceptance remain the historical comparator results."
+  ]
+}

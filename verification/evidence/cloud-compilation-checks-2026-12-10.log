@@ -1,0 +1,17 @@
+Checked 1564 files, 1516 Lean source contracts, 15 statements.
+Bundled imports, dependency paths, public pins and documentation links checked.
+⚠ [7995/8203] Replayed OrbitalBeta.Foundations.FiniteOrbital
+warning: OrbitalBeta/Foundations/FiniteOrbital.lean:209:2: Unused tactic linter: `change ∀ᵐ y ∂Measure.dirac b, y = b` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Build completed successfully (9525 jobs).
+⚠ [7995/8029] Replayed OrbitalBeta.Foundations.FiniteOrbital
+warning: OrbitalBeta/Foundations/FiniteOrbital.lean:209:2: Unused tactic linter: `change ∀ᵐ y ∂Measure.dirac b, y = b` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9525/9526] Built ComparatorChecks.Solution (2.7s)
+Build completed successfully (9526 jobs).
+Checked 1564 files, 1516 Lean source contracts, 15 statements.
+Bundled imports, dependency paths, public pins and documentation links checked.
+All expected axiom reports have the permitted closure.
+Compilation checks exit status 0
